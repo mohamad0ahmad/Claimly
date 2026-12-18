@@ -10,7 +10,8 @@ static class Deals
     public static HttpClient Web = new(new HttpClientHandler { AutomaticDecompression = System.Net.DecompressionMethods.All }) { Timeout = TimeSpan.FromSeconds(14), MaxResponseContentBufferSize = 8000000 };
     static Deals()
     {
-        Web.DefaultRequestHeaders.UserAgent.ParseAdd("Claimly/2.0");
+        var version = typeof(Deals).Assembly.GetName().Version.ToString(3);
+        Web.DefaultRequestHeaders.UserAgent.ParseAdd($"Claimly/{version}");
     }
     static string Val(JsonNode n, string k) => n?[k]?.ToString() ?? "";
     public static IEnumerable<Deal> Epic(string json)

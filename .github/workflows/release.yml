@@ -1,0 +1,32 @@
+name: Publish Claimly beta
+
+on:
+  push:
+    tags:
+      - 'v0.1.0-beta'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build and test the Windows archive
+        shell: pwsh
+        run: ./package.ps1 -Tag $env:GITHUB_REF_NAME
+      - name: Publish the tested archive and checksum
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          $archive = "artifacts/Claimly-$tag-win-x64.zip"
+          gh release create $tag $archive "$archive.sha256" --repo $env:GITHUB_REPOSITORY --verify-tag --prerelease --latest=false --title "Claimly $tag" --notes-file "docs/releases/$tag.md"

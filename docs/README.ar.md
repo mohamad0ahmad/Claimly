@@ -6,6 +6,10 @@
 
 ![شاشة البرنامج بحسابات وعروض تجريبية](home.png)
 
+## تحميل نسخة ويندوز
+
+حمّل [Claimly v0.1.0-beta لويندوز x64](https://github.com/mohamad0ahmad/Claimly/releases/download/v0.1.0-beta/Claimly-v0.1.0-beta-win-x64.zip) وثبّت [‎.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/10.0/runtime). فك ضغط الملف بالكامل وشغّل `Claimly.exe` وسيب ملفات DLL وJSON جنبه. [تفاصيل الإصدار التجريبي](https://github.com/mohamad0ahmad/Claimly/releases/tag/v0.1.0-beta).
+
 ## التشغيل من السورس
 
 هتحتاج Windows x64 و[‎.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) ومتصفح Brave أو Edge أو Chrome أو Firefox. افتح PowerShell من الفولدر اللي فيه ملف `build.ps1` وشغّل الأمرين بالترتيب.

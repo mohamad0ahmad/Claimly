@@ -8,6 +8,10 @@ Claimly is a Windows desktop app for finding limited-time free games on Epic Gam
 
 *The screenshot uses fictional offers and test accounts.*
 
+## Download for Windows x64
+
+Download [Claimly v0.1.0-beta for Windows x64](https://github.com/mohamad0ahmad/Claimly/releases/download/v0.1.0-beta/Claimly-v0.1.0-beta-win-x64.zip). Install the [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0/runtime), extract the entire ZIP and open `Claimly.exe`. Keep the accompanying DLL and JSON files together. See the [release notes](https://github.com/mohamad0ahmad/Claimly/releases/tag/v0.1.0-beta) for known limitations.
+
 ## Build and run
 
 Use Windows x64, the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and at least one of Brave, Edge, Chrome or Firefox. Open PowerShell in the repository root.

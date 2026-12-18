@@ -1,0 +1,42 @@
+# Build output and local tools
+[Bb]in/
+[Oo]bj/
+artifacts/
+App/
+.vs/
+.idea/
+.vscode/
+.dotnet/
+*.suo
+*.user
+*.pdb
+*.exe
+*.dll
+*.zip
+*.log
+*.tmp
+*.pfx
+*.key
+.env*
+Thumbs.db
+.DS_Store
+
+# Private configuration, profiles and exports
+ClaimlyLocal/
+ClaimlyV2/
+ClaimlyProfiles/
+Profiles/
+.claimly-v2
+Local State
+prefs.js
+Cookies
+Login Data
+settings.json
+accounts.xml
+*-deals.json
+Claimly-*.json
+Before-restore-*.json
+Claimly-Handoff*
+/*.json
+!/global.json
+/*.png
